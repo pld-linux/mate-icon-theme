@@ -5,12 +5,13 @@ Version:	1.28.0
 Release:	1
 License:	LGPL v3 or CC-BY-SA v3.0
 Group:		Themes
-Source0:	https://pub.mate-desktop.org/releases/1.28/%{name}-%{version}.tar.xz
+#Source0Download: https://github.com/mate-desktop/mate-icon-theme/releases
+Source0:	https://github.com/mate-desktop/mate-icon-theme/releases/download/v%{version}/%{name}-%{version}.tar.xz
 # Source0-md5:	38ddac962260a47bccdd5a377a07c6f8
 Patch0:		noarch-build.patch
 URL:		https://github.com/mate-desktop/mate-icon-theme
 BuildRequires:	autoconf >= 2.59
-BuildRequires:	automake >= 1:1.9
+BuildRequires:	automake >= 1:1.11
 BuildRequires:	gettext-tools >= 0.19.8
 BuildRequires:	icon-naming-utils >= 0.8.7
 BuildRequires:	mate-common
